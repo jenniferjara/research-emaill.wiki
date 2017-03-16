@@ -1,6 +1,6 @@
 ## Índice 
-* [Metas](https://github.com/jenniferjara/research-emaill/wiki/Metas) 
-* [Estilos](https://github.com/jenniferjara/research-emaill/wiki/Estilos-en-el-Head) 
-* [Contenido](https://github.com/jenniferjara/research-emaill/wiki/Contenido) 
-* [Clientes de servicio de mail](https://github.com/jenniferjara/research-emaill/wiki/Servicios-de-Mail)
-* [Referencias](https://github.com/jenniferjara/research-emaill/wiki/Referencias)
+ 1. [Metas](https://github.com/jenniferjara/research-emaill/wiki/Metas) 
+ 2. [Estilos](https://github.com/jenniferjara/research-emaill/wiki/Estilos-en-el-Head) 
+ 3. [Contenido](https://github.com/jenniferjara/research-emaill/wiki/Contenido) 
+ 4. [Clientes de servicio de mail](https://github.com/jenniferjara/research-emaill/wiki/Servicios-de-Mail)
+ 5. [Referencias](https://github.com/jenniferjara/research-emaill/wiki/Referencias)
