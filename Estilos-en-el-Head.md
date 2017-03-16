@@ -1,6 +1,6 @@
 ### Estilos en el Head
 
-* En el selector universal añadir text-size-adjust: 100% para evitar el crecimiento del texto en versiones moviles, con los prefijo por navegador.
+* En el selector universal añadir text-size-adjust: 100% para evitar que el texto crezca en versiones moviles, con los prefijo por navegador.
 * En el Body usar padding y margin 0.
 * Border-collapse: collapse; en las tablas para evitar espacios en el border.
 * En las tablas y celdas añadir mso-table-lspace: 0pt y 	mso-table-rspace: 0pt para que Outlook no añada espacios entre ellas.
