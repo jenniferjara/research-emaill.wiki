@@ -1,0 +1,26 @@
+### Metas
+
+* Código para el navegador a fin que valide el código HTML de archivo: 
+``` html
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+```
+* Soporte para los caracteres Unicode del documento:
+``` html 
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> 
+```
+* Control en las vistas móvil 
+``` html 
+<meta name="viewport" content="width=device-width"> 
+```
+* Permite una vista responsive en Windows Phone: 
+``` html 
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+``` 
+* Evita que los números telefonicos aparezcan como link
+``` html
+<meta name="format-detection" content="telephone=no">
+``` 
+* Deshabilita el auto-scale en iOS 10 mail: 
+``` html 
+<meta name="x-apple-disable-message-reformatting"> 
+```
