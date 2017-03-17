@@ -24,3 +24,7 @@
 ``` html 
 <meta name="x-apple-disable-message-reformatting"> 
 ```
+
+* * *
+
+[Email Meta Tag](https://www.emailonacid.com/blog/article/email-development/demystifying-meta-tags-in-email)
