@@ -6,7 +6,7 @@
  * Agregar condicionales <!--[if mso]>Outlook<![endif]--> para especificaciones de estilos, fondos de imagen o estructura en Outlook.
  * Utlizar márgenes (margin) con letra mayúscula.
 
-  [Emails in Outlook](https://www.emailonacid.com/blog/article/email-development/tips_and_tricks_outlook.com)
+  [Emails in Outlook](https://www.emailonacid.com/blog/article/email-development/tips_and_tricks_outlook.com) / [Condicionales para Outlook](http://labs.actionrocket.co/microsoft-outlook-conditional-statements)
 
 * * *
 
