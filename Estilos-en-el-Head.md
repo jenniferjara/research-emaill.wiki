@@ -1,11 +1,11 @@
 ### Estilos en el Head
 
-* En el selector universal añadir text-size-adjust: 100% para evitar que el texto crezca en versiones moviles, con los prefijo por navegador.
-* En el Body usar padding y margin 0.
-* Border-collapse: collapse; en las tablas para evitar espacios en el border.
-* En las tablas y celdas añadir mso-table-lspace: 0pt y 	mso-table-rspace: 0pt para que Outlook no añada espacios entre ellas.
-* Si usas titulos (h1,h2,...) párrafos o divs añadir padding y margin 0.
-* Display block; en las imagenes (img) para evitar que se añada espacios debajo de ellas.
-* Usar los seis caracteres del código hexadecimal de los colores.
+ * Selector universal: añadir text-size-adjust: 100% para evitar que el texto crezca en versiones moviles, con los prefijo según navegador.
+ * Body: añadir padding y margin 0.
+ * Tablas: Border-collapse: collapse; evita espacios en los border.
+ * Tablas y celdas: mso-table-lspace: 0pt y 	mso-table-rspace: 0pt, evita que Outlook añada espacio entre ellas.
+ * Titulos, parrafos o divs, añadir padding y margin 0.
+ * Imagenes: display block evita que se añadan espacios debajo de ellas.
+ * Colores: usar los seis digitos de cógido hexadecimal.
 
 * * *
