@@ -16,6 +16,6 @@
  * Soporta estilos en el head y especificaciones en las media queries usando !important. 
  * El bloque de estilos no debe superar los 8192 carácteres.
  * Usar un bloque para estilos y otro para Media Queries. 
- * Gmail no es compatible con selectores de atributos y para Yahoo ya no es necesario el uso de ellos.
+ * Gmail no es compatible con selectores de atributos y en Yahoo ya no es necesario el uso de ellos.
 
 * * *
