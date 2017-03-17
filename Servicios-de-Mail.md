@@ -18,6 +18,6 @@
  * Usar un bloque para estilos y otro para Media Queries. 
  * Gmail no es compatible con selectores de atributos y en Yahoo ya no es necesario el uso de ellos.
 
-  [CSS in Gmail](https://developers.google.com/gmail/design/reference/supported_css)
+    [CSS in Gmail](https://developers.google.com/gmail/design/reference/supported_css)
 
 * * *
