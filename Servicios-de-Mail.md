@@ -15,6 +15,8 @@
  * Centrar los elementos en una tabla con table-layout: fixed; .
  * Si un elemento tiene estilos especificos usar estilos inline más !important.
 
+* * *
+
 #### C. Gmail
 
  * Soporta estilos en el head y especificaciones en las media queries usando !important. 
