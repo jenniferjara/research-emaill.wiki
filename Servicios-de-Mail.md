@@ -3,8 +3,8 @@
 #### A. Outlook
 
  * Fuerza a Outlook a respetar la altura de la celda (td): mso-line-height-rule: exactly; .
- * Agregar condicionales <!--[if mso]>Outlook<![endif]--> para especificaciones de estilos, fondos de imagen o estructura en Outlook.
  * Utlizar márgenes (margin) con letra mayúscula.
+ * Usar condicionales <!--[if mso]>Outlook<![endif]--> para especificaciones de estilos, fondos de imagen o estructura en Outlook.
 
   [Emails in Outlook](https://www.emailonacid.com/blog/article/email-development/tips_and_tricks_outlook.com) / [Condicionales para Outlook](http://labs.actionrocket.co/microsoft-outlook-conditional-statements)
 
