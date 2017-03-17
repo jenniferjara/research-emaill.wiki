@@ -6,6 +6,10 @@
  * Agregar condicionales <!--[if mso]>Outlook<![endif]--> para especificaciones de estilos, fondos de imagen o estructura en Outlook.
  * Utlizar márgenes (margin) con letra mayúscula.
 
+  [Emails in Outlook](https://www.emailonacid.com/blog/article/email-development/tips_and_tricks_outlook.com)
+
+* * *
+
 #### B. Yahoo 
 
  * Centrar los elementos en una tabla con table-layout: fixed; .
