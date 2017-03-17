@@ -1,10 +1,14 @@
 ### Estilos en el Head
 
+ * Selector Universal: -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; detiene que Windows mobile redimencione el texto pequeño. 
  * Body: añadir padding y margin 0.
  * Tablas: Border-collapse: collapse; evita espacios en los border.
- * Tablas y celdas: mso-table-lspace: 0pt y mso-table-rspace: 0pt, para evitar que Outlook añada espacio entre ellas.
+ * Tablas y celdas: mso-table-lspace: 0pt y mso-table-rspace: 0pt, remueve los espacio entre ellas en Outlook.
  * Titulos, parrafos o divs, añadir padding y margin 0.
- * En imagenes añadir display: block, para evitar Outlook les agregue espacios debajo.
- * Colores: usar los seis digitos de cógido hexadecimal.
+ * En imagenes añadir:
+   +  display: block, para evitar Outlook les agregue espacios debajo; 
+   + -ms-interpolation-mode: bicubic; redenrizacion suave en el tamaño de las imágenes en IE.
+   + max-width: 100%; se adaptará al tamaño de su contenedor.
+ * Colores: usar los seis dígitos de código hexadecimal.
 
 * * *
