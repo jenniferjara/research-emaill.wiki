@@ -18,34 +18,19 @@
  * Añadir color de fondo con el atributo bgcolor y con los seis caracteres hexadecimales.
  * Añadir una imagen de fondo con el atributo background en las celdas (td).
 
-#### D. Botones
-
- 1. Con Borde
-  + Una tabla sin ancho. (tr>td>)
-  + Usar una tabla con border-collapse separate, border-radius y borde. (tr>)
-  + Una celda con padding y estilos de fuentes.
-  + Un enlace con sus estilos especificos.
-
- 2. Con Relleno
-  + Una tabla sin ancho. (tr>)
-  + Una celda con padding, border-radius y color de fondo.
-  + Un enlace con sus estilos especificos.
-
-* Colocar en los enlaces href validos para las pruebas del mail.
-
-#### E. Imagenes
+#### D. Imagenes
 
  * Usar Alt adecuados para dar referencia al usuario del contenido de la imagen en caso no carguen.
  * Mantener un peso ligero en las imágenes (standard 250kb - ideal 100kb).
  * Border=0 evita que las imagenes tengan un border azul al usarlas de enlaces.
  * Para Outlook establecer el ancho de la imagen con atributo HTML, Gmail y Yahoo soportan CSS. 
 
-#### F. Tipografias
+#### E. Tipografias
 
  * Fuentes como Arial, Comic Sans, Courier, Georgia, Verdana, Times New Roman; son confiables y soportadas por los clientes de mail. [Fonts en Email](https://help.sharpspring.com/hc/en-us/articles/115001033467-Using-Fonts-to-Get-the-Most-Out-of-Your-Email-Marketing) .
  * El método @import tiene soporte en dispositivos iOS y Apple Mail, en Gmail y Outlook no tiene soporte.
 
-#### G. Videos 
+#### F. Videos 
 
 * Compatible con iOS, Apple Mail y Outlook.com, usar media queries para ocultar o mostrar segun el tipo de cliente.
 
