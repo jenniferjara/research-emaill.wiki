@@ -25,6 +25,15 @@
 ``` html 
 <meta name="x-apple-disable-message-reformatting"> 
 ```
+### Estilos CSS en el head
+* Colocar etiquetas para el futuro css y media queries para las vistas móviles.
+```html
+<style type="text/css"> 
+        @media screen and (max-width: 630px) {
+
+        }
+</style>
+```
 
 * * *
 [Code a Email](https://litmus.com/community/learning/24-how-to-code-a-responsive-email-from-scratch)
