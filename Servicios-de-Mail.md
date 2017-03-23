@@ -4,7 +4,8 @@
 
  * Fuerza a Outlook a respetar la altura de la celda (td): mso-line-height-rule: exactly; .
  * Utlizar márgenes (margin) con letra mayúscula.
- * Usar condicionales ``` <!--[if mso]>Outlook<![endif]--> ``` para indicaciones de estilo, imagenes de fondo, etc en Outlook. 
+ * Usar condicionales ``` <!--[if mso]>Outlook<![endif]--> ``` para indicaciones de estilo, imagenes de fondo, etc en Outlook.
+ * Soporta clases de estilos.
 
    [Emails in Outlook](https://www.emailonacid.com/blog/article/email-development/tips_and_tricks_outlook.com) / [Condicionales para Outlook](http://labs.actionrocket.co/microsoft-outlook-conditional-statements)
 
@@ -12,8 +13,8 @@
 
 #### B. Yahoo 
 
- * Centrar los elementos en una tabla con table-layout: fixed; .
- * Si un elemento tiene estilos especificos usar estilos inline más !important.
+ * Usar table-layout: fixed; para centrar los elementos de una tabla.
+ * Si un elemento tiene estilos específicos usar estilos inline.
 
 * * *
 
