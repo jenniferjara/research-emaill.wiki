@@ -35,7 +35,7 @@
 </style>
 ```
 * * * 
-[[my internal link|https://github.com/jenniferjara/research-emaill/wiki/Estilos-en-el-Head]]
+
 [Siguiente](https://github.com/jenniferjara/research-emaill/wiki/Estilos-en-el-Head)
 
 * * *
