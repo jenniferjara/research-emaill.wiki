@@ -10,8 +10,9 @@
 #### B. Celdas
 
  * Agregar atributos align(alineamiento) y valign(alineamiento vertical).
- * Es seguro usar relleno (padding) en las celdas (td), en otros elementos (como divs o párrafos) tiene un comportamiento diferente en Outlook. 
+ * Es seguro usar relleno (padding) en las celdas (td), en otros elementos (como divs o párrafos) tiene un comportamiento diferente en Outlook y en Yahoo.
  * Los estilos para fuentes y textos son seguros de aplicar en las celdas, y evitas que Yahoo sobreescriba tu estilos.
+ * Para Outlook ser más especificos en los estilos.
 
 #### C. Fondos
 
@@ -22,8 +23,7 @@
 
  * Usar Alt adecuados para dar referencia al usuario del contenido de la imagen en caso no carguen.
  * Mantener un peso ligero en las imágenes (standard 250kb - ideal 100kb).
- * Border=0 evita que las imagenes tengan un border azul al usarlas de enlaces.
- * Para Outlook establecer el ancho de la imagen con atributo HTML, Gmail y Yahoo soportan CSS. 
+ * Para Outlook establecer el ancho de la imagen con atributo HTML. 
 
 #### E. Tipografias
 
