@@ -1,5 +1,5 @@
 ## Índice 
- 1. [Metas Tags](https://github.com/jenniferjara/research-emaill/wiki/Metas-Tag) 
+ 1. [Preparación del documento](https://github.com/jenniferjara/research-emaill/wiki/Preparaci%C3%B3n-del-documento-HTML) 
  2. [Estilos](https://github.com/jenniferjara/research-emaill/wiki/Estilos-en-el-Head) 
  3. [Estructura y contenido](https://github.com/jenniferjara/research-emaill/wiki/Estructura-y-contenido) 
  4. [Clientes de servicio de mail](https://github.com/jenniferjara/research-emaill/wiki/Servicios-de-Mail)
