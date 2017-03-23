@@ -34,6 +34,9 @@
         }
 </style>
 ```
+* * * 
+
+[Siguiente](https://github.com/jenniferjara/research-emaill/wiki/Estilos-en-el-Head)
 
 * * *
 [Code a Email](https://litmus.com/community/learning/24-how-to-code-a-responsive-email-from-scratch)
