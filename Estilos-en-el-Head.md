@@ -12,6 +12,7 @@
    + -ms-interpolation-mode: bicubic; redenrizacion suave en el tamaño de las imágenes en IE.
    + max-width: 100%; se adaptará al tamaño de su contenedor.
  * Colores: usar los seis dígitos de código hexadecimal.
+ * En media queries se puede cambiar los estilos de un elemento usando !important.
 
 * * *
 [Next - Estructura del contenido](https://github.com/jenniferjara/research-emaill/wiki/Estructura-del-contenido) 
