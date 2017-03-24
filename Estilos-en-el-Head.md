@@ -12,3 +12,5 @@
  * Colores: usar los seis dígitos de código hexadecimal.
 
 * * *
+[Next - Estructura y contenido](https://github.com/jenniferjara/research-emaill/wiki/Estructura-y-contenido) 
+* * *
