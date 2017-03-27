@@ -1,4 +1,4 @@
-### Estilos en el Head
+Estas son recomendaciones al momento de poner estilos en el email.
 
  * Selector Universal: -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; detiene que Windows mobile redimencione el texto pequeño. 
  * Body: añadir padding y margin 0.
