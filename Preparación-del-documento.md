@@ -1,4 +1,4 @@
-Esta es una estructura básica con la que se puede empezar a maquetar un email
+Esta es una estructura básica para empezar a maquetar un email
 
 ``` html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
