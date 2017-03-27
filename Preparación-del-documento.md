@@ -40,6 +40,7 @@ Esta es una estructura básica para empezar a maquetar un email
     </head>
 ``` 
 
+_* retirar los comentarios para empezar a maquetar_
 * * *
 ##### Referencias
 [Code a Email](https://litmus.com/community/learning/24-how-to-code-a-responsive-email-from-scratch) / [Email Meta Tag](https://www.emailonacid.com/blog/article/email-development/demystifying-meta-tags-in-email) 
