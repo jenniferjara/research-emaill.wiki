@@ -1,5 +1,3 @@
-Esta es una información general sobre las características que deben tener los principales elementos de un email html.
-
 #### A. Tablas (table)
 
  * Agregar atributos border=0, cellpadding=0, cellspacing=0.
