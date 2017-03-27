@@ -1,9 +1,9 @@
-### DOCTYPE para el documento 
+#### DOCTYPE para el documento 
 
 ``` html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
 ```
-### Content Type y Meta tags
+#### Content Type y Meta tags
 
 * Soporte para los caracteres Unicode del documento y especifica el tipo de contenido:
 ``` html 
