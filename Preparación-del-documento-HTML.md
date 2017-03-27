@@ -44,5 +44,5 @@ Esta es una estructura básica con la que se puede empezar a maquetar un email
 #### Referencias
 [Code a Email](https://litmus.com/community/learning/24-how-to-code-a-responsive-email-from-scratch) / [Email Meta Tag](https://www.emailonacid.com/blog/article/email-development/demystifying-meta-tags-in-email) 
 * * * 
-[Next - Estilos](https://github.com/jenniferjara/research-emaill/wiki/Estilos-en-el-Head)
+[Next - Estilos](https://github.com/jenniferjara/research-emaill/wiki/Gu%C3%ADa-General-para-los-estilos-(CSS))
 * * *
