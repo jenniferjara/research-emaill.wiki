@@ -1,4 +1,4 @@
-Esta es una información general sobre las características que deben tener los principales elementos al crear un email Html.
+Esta es una información general sobre las características que deben tener los principales elementos de un email html.
 
 #### A. Tablas (table)
 
