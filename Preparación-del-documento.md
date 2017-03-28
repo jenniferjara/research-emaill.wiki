@@ -15,10 +15,6 @@ Esta es una estructura básica para empezar a maquetar un email
         <meta name="format-detection" content="telephone=no">
         <!-- Evita la escala automatica en iOS 10 mail -->
         <meta name="x-apple-disable-message-reformatting"> 
-        
-
-        <meta name="robots" content="noodp,noydir" /> 
-        <meta name="description" content="Descripcion corta del email."/>
 
         <title>Título del email</title>
 
