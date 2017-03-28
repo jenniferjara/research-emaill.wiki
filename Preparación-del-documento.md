@@ -4,14 +4,15 @@ Esta es una estructura básica para empezar a maquetar un email
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es">
 <head>
-        <!-- Soporte para los caracteres Unicode del documento y especifica el tipo de contenido -->
+        <!-- Soporte para los caracteres del documento a tráves de varios clientes de mail -->
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-        <!-- Control en las vistas móvil -->
+        <!-- Control el tamaño en que el navegador muestra el mail -->
         <meta name="viewport" content="width=device-width">
-        <!-- Vista responsive en Windows Phone -->
+        <!-- Permite una vista adaptable en windows phone -->
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         
-        <!-- Evita que los números telefónicos aparezcan como link -->
+        <!-- Evitan que iOS convierta a direcciones y números de teléfono en enlaces -->
+        <meta name="format-detection" content="date=no">
         <meta name="format-detection" content="telephone=no">
         <!-- Evita la escala automatica en iOS 10 mail -->
         <meta name="x-apple-disable-message-reformatting"> 
@@ -20,7 +21,7 @@ Esta es una estructura básica para empezar a maquetar un email
 
         <style>
 
-            /*aquí van tus estilos*/
+            /*aquí van los estilos*/
 
         </style>
 
