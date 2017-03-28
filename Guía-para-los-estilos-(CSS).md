@@ -18,5 +18,5 @@ Estas son recomendaciones al momento de poner estilos en el email.
  * En media queries se puede cambiar los estilos de un elemento usando !important.
 
 * * *
-[Next - Estructura del contenido](https://github.com/jenniferjara/research-emaill/wiki/Estructura-del-contenido) 
+[Siguiente - Estructura del contenido](https://github.com/jenniferjara/research-emaill/wiki/Estructura-del-contenido) 
 * * *
