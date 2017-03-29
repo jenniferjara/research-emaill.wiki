@@ -29,4 +29,3 @@
 
 * * *
 **Siguiente:** [**Infografía**](https://github.com/jenniferjara/research-emaill/wiki/Infograf%C3%ADa) 
-* * *
