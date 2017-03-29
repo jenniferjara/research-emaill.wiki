@@ -44,4 +44,3 @@ Referencias: [Code a Email](https://litmus.com/community/learning/24-how-to-code
 
 * * * 
 **Siguiente:** [**Estilos**](https://github.com/jenniferjara/research-emaill/wiki/Gu%C3%ADa-para-los-estilos-(CSS))
-* * *
