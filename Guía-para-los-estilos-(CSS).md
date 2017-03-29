@@ -52,7 +52,7 @@ _Por la misma razón que en el Body; estos tienen diferentes estilos para estos 
      }
 ```
 
- * Colores: usar los seis dígitos de código hexadecimal.
+ * Colores: usar los seis dígitos de código hexadecimal ``` #ffffff ```
  * En media queries se puede cambiar los estilos de un elemento usando !important.
 
 _*retirar los comentarios para maquetar._
