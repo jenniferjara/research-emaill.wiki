@@ -28,5 +28,5 @@
     [CSS in Gmail](https://developers.google.com/gmail/design/reference/supported_css) / [Email Development in Gmail](https://www.emailonacid.com/blog/article/email-development/12_things_you_must_know_when_developing_for_gmail_and_gmail_mobile_apps)
 
 * * *
-[Siguiente - Infografía](https://github.com/jenniferjara/research-emaill/wiki/Infograf%C3%ADa) 
+Siguiente: [**Infografía**](https://github.com/jenniferjara/research-emaill/wiki/Infograf%C3%ADa) 
 * * *
