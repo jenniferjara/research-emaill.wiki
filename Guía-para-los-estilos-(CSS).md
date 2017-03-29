@@ -9,10 +9,29 @@ Estas son recomendaciones al momento de poner estilos en el email.
        }
 ```
 
- 
- * Body: añadir padding y margin 0.
- * Tablas: Border-collapse: collapse; evita espacios en los border.
- * Tablas y celdas: mso-table-lspace: 0pt y mso-table-rspace: 0pt, remueve los espacio entre ellas en Outlook.
+ * Evita estos estilos según cada navegador y tenemos las mismas proporciones en todos.
+``` css
+  body{
+	padding: 0px !important;
+	margin: 0px !important;
+       }
+```
+
+ * Evita espacios en los border de las tablas.
+```css
+  table{
+	border-collapse: collapse !important;
+       }
+``` 
+
+ * Remueve los espacio entre tablas y celdas en Outlook.
+```css
+  table, td{
+	mso-table-lspace: 0pt !important;
+	mso-table-rspace: 0pt !important;
+       }
+```
+
  * Titulos, parrafos o divs, añadir padding y margin 0, porque en Outlook y Yahoo estos elementos se comportan de forma diferente.
 
     _Para ver la maquetacion del mail normalmente lo hacemos usando algún navegador (Chrome, Mozila, IE, etc), 
