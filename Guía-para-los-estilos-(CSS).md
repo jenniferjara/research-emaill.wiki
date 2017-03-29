@@ -1,6 +1,15 @@
 Estas son recomendaciones al momento de poner estilos en el email.
 
- * Selector Universal: -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; detiene que Windows mobile redimencione el texto pequeño. 
+ * Detiene que Windows mobile redimencione el texto pequeño. 
+```css
+     * {
+        -ms-text-size-adjust: 100% !important;
+        -moz-text-size-adjust: 100% !important;
+	-webkit-text-size-adjust: 100% !important;
+       }
+```
+
+ 
  * Body: añadir padding y margin 0.
  * Tablas: Border-collapse: collapse; evita espacios en los border.
  * Tablas y celdas: mso-table-lspace: 0pt y mso-table-rspace: 0pt, remueve los espacio entre ellas en Outlook.
