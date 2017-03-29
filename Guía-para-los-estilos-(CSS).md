@@ -9,7 +9,7 @@ Estas son recomendaciones al momento de poner estilos en el email.
        }
 ```
 
- * Evita estos estilos según cada navegador y tenemos las mismas proporciones en todos.
+ * Para la misma proporción en diferentes navegadores.
 ``` css
   body{
 	padding: 0px !important;
@@ -39,7 +39,7 @@ Estas son recomendaciones al momento de poner estilos en el email.
 	margin: 0px !important;
        }
 ```
-_Para ver la maquetacion del mail normalmente lo hacemos usando algún navegador (Chrome, Mozila, IE, etc), estos tienen diferentes estilos para estos elementos los cuales no son reconocidos en los servicios de mail al realizar el test; para evitar los problemas es mejor que estos elementos tengan margin y padding 0 (igual que el body)._
+_Por la misma razón que en el Body; estos tienen diferentes estilos para estos elementos los cuales no son reconocidos en los servicios de mail al realizar el test._
 
  * En imagenes añadir:
 ```css
