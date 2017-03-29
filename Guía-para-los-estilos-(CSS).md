@@ -58,5 +58,5 @@ _Por la misma razón que en el Body; estos tienen diferentes estilos para estos 
 _*retirar los comentarios para maquetar._
 
 * * *
-[Siguiente - Estructura del contenido](https://github.com/jenniferjara/research-emaill/wiki/Estructura-del-contenido) 
+[Siguiente: Elementos del contenido](https://github.com/jenniferjara/research-emaill/wiki/Elementos-del-contenido) 
 * * *
