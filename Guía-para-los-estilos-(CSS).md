@@ -1,6 +1,6 @@
 Estas son recomendaciones al momento de poner estilos en el email.
 
- * Detiene que Windows mobile redimencione el texto pequeño. 
+ * Detiene que Windows mobile redimensione el texto pequeño. 
 ```css
      * {
         -ms-text-size-adjust: 100% !important;
